@@ -254,4 +254,4 @@
 
 ---
 
-[Сценарий использования.pdf](https://github.com/user-attachments/files/25482898/Use.case.pdf)
+[Сценарий использования.pdf](https://github.com/moevm/mse1h2026-draineye/blob/reports/docs/Use.case.pdf)
